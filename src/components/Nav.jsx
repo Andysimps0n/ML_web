@@ -4,7 +4,6 @@ function Nav() {
   return (
     <div className="nav-container">
       <Link to="/" className="nav-item">Home</Link>
-      <Link to="/neuralnetwork" className="nav-item">Neural Network</Link>
     </div>
   )
 }
